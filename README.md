@@ -1,2 +1,5 @@
 # amber-runner
-Lightweight Ruby utilities and helpers (amber-runner)
+
+Lightweight `Ruby` utilities maintained by @silvasparkx.
+
+- Focus: Cloud-native plumbing, container slimming, and health checks.
